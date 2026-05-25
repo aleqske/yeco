@@ -84,6 +84,10 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-14 lg:grid-cols-[1.3fr_2fr] lg:gap-20">
           <div>
             <Logo className="[&_span:first-child]:text-cream-50 [&_span:last-child]:text-cream-50/60" />
+            <p className="mt-4 font-display text-sm font-semibold uppercase tracking-[0.3em] text-accent-400">
+              Educate <span className="text-cream-50/40">·</span> Empower{" "}
+              <span className="text-cream-50/40">·</span> Elevate
+            </p>
             <p className="mt-6 max-w-md text-base leading-7 text-cream-50/75">
               Youth Empowerment in Community Organisation. A Nairobi-based
               Public Benefit Organisation working in education, mental

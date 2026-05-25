@@ -24,7 +24,11 @@ export function Hero() {
             Nairobi-based · NGO, 2026
           </span>
 
-          <h1 className="mt-6 font-display text-3xl font-semibold leading-[1.02] tracking-tight text-ink-900 dark:text-cream-50 sm:text-4xl lg:text-5xl">
+          <p className="mt-6 font-display text-xs font-semibold uppercase tracking-[0.32em] text-accent-600 dark:text-accent-400 sm:text-sm">
+            Educate <span className="text-ink-900/30 dark:text-cream-50/30">·</span> Empower <span className="text-ink-900/30 dark:text-cream-50/30">·</span> Elevate
+          </p>
+
+          <h1 className="mt-3 font-display text-3xl font-semibold leading-[1.02] tracking-tight text-ink-900 dark:text-cream-50 sm:text-4xl lg:text-5xl">
             For the young people of{" "}
             <span className="relative inline-block">
               <span className="relative z-10 text-brand-800 dark:text-brand-200">
